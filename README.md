@@ -9,4 +9,4 @@ criar um programa capas de criar senhas seguras
 
 - Gerar senha aleatória de acordo com uma string que contem todas as letras , numeros e simbulos.
 
-*Projeto em desenvolvimento versão 0.0.1*
+*Projeto em desenvolvimento versão 0.0.2*
